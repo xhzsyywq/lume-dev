@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **本仓库是 Lume 源码的个人开发分支，仅供个人使用，开发版未经过大规模测试。**
+> 主要新增功能：**可选择 Wallpaper Engine 壁纸**（Steam 创意工坊与本地项目）。
+> 开源声明、许可证与第三方组件说明一律沿用上游源项目（AGPL-3.0），未作修改。
+> 详见 [IMPORTANT.md](IMPORTANT.md)。本仓库文档由 **DSH** 维护，与上游官方发布无关。
+
 # Lume Desktop
 
 这是 Lume Windows 桌面客户端（壁纸、桌面组件、任务栏、Dock、灵动岛、音乐等）的源码。
